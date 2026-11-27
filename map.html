@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title> Campus Maintenance Reporter - Campus Map </title>
+		<meta charset="UTF-8" />
+		<link rel="stylesheet" type="text/css" href="style.css" />
+		<script type="text/javascript" src="script.js"></script>
+	</head>
+	<body>
+		<div id="header">
+			<h1> Campus Maintenance Reporter </h1>
+			<p> Al-Yamamah University </p>
+		</div>
+
+		<p class="menu">
+			<a href="index.html"> Home </a>
+			<a href="report.html"> Report a Problem </a>
+			<a href="reports.html"> Existing Reports </a>
+			<a href="map.html" class="current"> Campus Map </a>
+		</p>
+
+		<div class="content">
+			<div class="box">
+				<h2> Campus Problem Map </h2>
+				<p> Click a building to see its problems. </p>
+				<div class="map">
+					<table class="map">
+						<tr>
+							<td><button class="building" id="b0" onclick="showBuilding(0)"> Tuwaiq Building </button></td>
+							<td><button class="building" id="b1" onclick="showBuilding(1)"> Najd Building </button></td>
+							<td><button class="building" id="b2" onclick="showBuilding(2)"> Main Building </button></td>
+							<td><button class="building" id="b3" onclick="showBuilding(3)"> Library Hall </button></td>
+							<td><button class="building" id="b4" onclick="showBuilding(4)"> Sports Center </button></td>
+						</tr>
+					</table>
+				</div>
+			</div>
+
+			<div class="box">
+				<h2 id="buildingName"> Choose a building </h2>
+				<p> Active reports: <b><span id="active"> - </span></b></p>
+				<p> Fixed reports: <b><span id="fixed"> - </span></b></p>
+				<p> High priority: <b><span id="high"> - </span></b></p>
+				<p> Most common issue: <b><span id="common"> - </span></b></p>
+				<p> Last resolved: <b><span id="last"> - </span></b></p>
+				<p id="warning"> Click a building on the map. </p>
+
+				<table>
+					<thead>
+						<tr>
+							<th> Ticket </th>
+							<th> Building </th>
+							<th> Room </th>
+							<th> Problem </th>
+							<th> Description </th>
+							<th> Priority </th>
+							<th> Status </th>
+						</tr>
+					</thead>
+					<tbody id="buildingRows">
+					</tbody>
+				</table>
+			</div>
+		</div>
+
+		<div id="footer">
+			<p> Baraa and Qaswara - CIS201 Project </p>
+		</div>
+	</body>
+</html>

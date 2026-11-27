@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title> Campus Maintenance Reporter - Existing Reports </title>
+		<meta charset="UTF-8" />
+		<link rel="stylesheet" type="text/css" href="style.css" />
+		<script type="text/javascript" src="script.js"></script>
+	</head>
+	<body>
+		<div id="header">
+			<h1> Campus Maintenance Reporter </h1>
+			<p> Al-Yamamah University </p>
+		</div>
+
+		<p class="menu">
+			<a href="index.html"> Home </a>
+			<a href="report.html"> Report a Problem </a>
+			<a href="reports.html" class="current"> Existing Reports </a>
+			<a href="map.html"> Campus Map </a>
+		</p>
+
+		<div class="content">
+			<div class="box">
+				<h2> Existing Reports </h2>
+				<p>
+					Building:
+					<select id="building">
+						<option>All</option>
+						<option>Tuwaiq Building</option>
+						<option>Najd Building</option>
+						<option>Main Building</option>
+						<option>Library Hall</option>
+						<option>Sports Center</option>
+					</select>
+					<button class="btn" onclick="showReports()"> Filter </button>
+				</p>
+
+				<table>
+					<thead>
+						<tr>
+							<th> Ticket </th>
+							<th> Building </th>
+							<th> Room </th>
+							<th> Problem </th>
+							<th> Description </th>
+							<th> Priority </th>
+							<th> Status </th>
+						</tr>
+					</thead>
+					<tbody id="reportRows">
+					</tbody>
+				</table>
+			</div>
+
+			<div class="box">
+				<h2> Status Meaning </h2>
+				<dl>
+					<dt> <span class="new">New</span> </dt>
+					<dd> The report was received and is waiting for a technician. </dd>
+					<dt> <span class="progress">In Progress</span> </dt>
+					<dd> A technician is working on the problem. </dd>
+					<dt> <span class="fixed">Fixed</span> </dt>
+					<dd> The problem has been fixed. </dd>
+				</dl>
+			</div>
+		</div>
+
+		<div id="footer">
+			<p> Baraa and Qaswara - CIS201 Project </p>
+		</div>
+
+		<script>
+			showReports();
+		</script>
+	</body>
+</html>

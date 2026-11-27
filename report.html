@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title> Campus Maintenance Reporter - Report a Problem </title>
+		<meta charset="UTF-8" />
+		<link rel="stylesheet" type="text/css" href="style.css" />
+		<script type="text/javascript" src="script.js"></script>
+	</head>
+	<body>
+		<div id="header">
+			<h1> Campus Maintenance Reporter </h1>
+			<p> Al-Yamamah University </p>
+		</div>
+
+		<p class="menu">
+			<a href="index.html"> Home </a>
+			<a href="report.html" class="current"> Report a Problem </a>
+			<a href="reports.html"> Existing Reports </a>
+			<a href="map.html"> Campus Map </a>
+		</p>
+
+		<div class="content">
+			<div class="box">
+				<h2> Report a Problem </h2>
+				<img class="picture" src="images/report.png" alt="A report form" />
+				<p> Fill in every field and click <b>Submit Report</b>. </p>
+
+				<form action="#">
+					<table class="form">
+						<tr>
+							<th> Full name: </th>
+							<td><input type="text" id="name" name="name" size="40" /></td>
+						</tr>
+						<tr>
+							<th> Building: </th>
+							<td>
+								<select id="building" name="building">
+									<option>Choose a building</option>
+									<option>Tuwaiq Building</option>
+									<option>Najd Building</option>
+									<option>Main Building</option>
+									<option>Library Hall</option>
+									<option>Sports Center</option>
+								</select>
+							</td>
+						</tr>
+						<tr>
+							<th> Room number: </th>
+							<td><input type="text" id="room" name="room" size="40" /></td>
+						</tr>
+						<tr>
+							<th> Problem type: </th>
+							<td>
+								<select id="type" name="type">
+									<option>Choose a problem type</option>
+									<option>Furniture</option>
+									<option>Lighting</option>
+									<option>Air Conditioning</option>
+									<option>Water Leak</option>
+									<option>Printer</option>
+									<option>Projector</option>
+									<option>Classroom Space</option>
+									<option>Other</option>
+								</select>
+							</td>
+						</tr>
+						<tr>
+							<th> Describe the problem: </th>
+							<td><textarea id="description" name="description" rows="4" cols="40"></textarea></td>
+						</tr>
+						<tr>
+							<th> </th>
+							<td>
+								<input type="button" class="btn" value="Submit Report" onclick="submitReport()" />
+								<input type="reset" class="clear" value="Clear" />
+							</td>
+						</tr>
+					</table>
+				</form>
+
+				<div id="receipt"></div>
+			</div>
+		</div>
+
+		<div id="footer">
+			<p> Baraa and Qaswara - CIS201 Project </p>
+		</div>
+	</body>
+</html>
